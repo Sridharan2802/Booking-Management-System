@@ -1,0 +1,47 @@
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>BookingEmailUtility</members>
+        <members>BookingNotificationBatch</members>
+        <members>BookingTriggerHelper</members>
+        <name>ApexClass</name>
+    </types>
+<types>
+        <members>Booking_Notify_Contacts_on_Delivery_Date</members>
+        <members>Booking_Portal_Screen_Flow</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Booking_Notify_Contacts_on_Delivery_Date</members>
+        <members>Booking_Portal_Screen_Flow</members>
+        <name>FlowDefinition</name>
+    </types>
+<types>
+        <members>Booking_History__c</members>
+        <members>Booking__c</members>
+        <name>CustomObject</name>
+    </types>
+<types>
+        <members>Booking_History__c.Booking__c</members>
+        <members>Booking_History__c.Change_Date__c</members>
+        <members>Booking_History__c.Changed_By__c</members>
+        <members>Booking_History__c.Field_Changed__c</members>
+        <members>Booking_History__c.New_Value__c</members>
+        <members>Booking_History__c.Old_Value__c</members>
+        <members>Booking__c.Account__c</members>
+        <members>Booking__c.Consignment_Number__c</members>
+        <members>Booking__c.Contact__c</members>
+        <members>Booking__c.Delivery_Address__c</members>
+        <members>Booking__c.Delivery_Date__c</members>
+        <members>Booking__c.Item_Type__c</members>
+        <members>Booking__c.Logistic_Company__c</members>
+        <members>Booking__c.Quantity__c</members>
+        <members>Booking__c.Status__c</members>
+        <members>Booking__c.Volume__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>BookingTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <version>65.0</version>
+</Package>
